@@ -12,7 +12,7 @@ A bilingual (English and Chinese) website for beginner investors. For every S&P 
 
 - **Data quality:** checked 20 quarters of third-party ratios for all 500 companies against SEC XBRL filings and found 1–14% errors at about 100 companies; quarters off by more than 15% are now excluded automatically.
 - **Valuation by business type:** chose the multiple each kind of company is actually valued on (P/B for banks, P/S for cyclicals, FFO for REITs), because one method applied to every company gave numbers far from reality for some of them.
-- **Testing the idea honestly:** ran point-in-time tests that use only data available at each date. "Cheap versus its own history" did not predict next-quarter returns, and the site says so in plain language.
+- **Testing the idea honestly:** ran point-in-time tests that use only data available at each date. "Cheap versus its own history" did not predict next-quarter returns.
 - **For beginners:** after early users said a page full of data was hard to read, added a beginner's guide and reworked the layout and introductions.
 - **Reach:** 53K+ page views since the November 2026 launch (Cloudflare server-side count).
 
